@@ -1,0 +1,9 @@
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{margin:0;background:var(--surface-page);color:var(--text-primary);font:var(--text-body);letter-spacing:var(--ls-cn-body);text-wrap:pretty}
+h1,h2,h3,h4{margin:0;letter-spacing:var(--ls-heading)}
+p{margin:0}
+a{color:var(--text-link);text-decoration:none;border-bottom:1px solid var(--border-default);transition:var(--transition-control)}
+a:hover{color:var(--text-link-hover);border-bottom-color:var(--accent)}
+::selection{background:var(--ink-1000);color:var(--white)}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}

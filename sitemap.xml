@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/index.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/about.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/products.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/events.html</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/event-detail.html?e=madbest</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/event-detail.html?e=racing-underdog</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://REPLACE-WITH-YOUR-DOMAIN/event-detail.html?e=wsn-tarung</loc><changefreq>monthly</changefreq></url>
+</urlset>
