@@ -1501,53 +1501,20 @@ Object.assign(__ds_scope, { AboutStory });
 
 // ui_kits/website/BrandIntro.jsx
 try { (() => {
-const KEYS = [['专业', '懂体育，也懂传播'], ['可靠', '从赛事到落地，全程可控'], ['年轻', '用年轻人的语言讲体育']];
+const KEYS = [['01', '专业', '懂体育，也懂传播'], ['02', '可靠', '从赛事到落地，全程可控'], ['03', '年轻', '用年轻人的语言讲体育']];
 function BrandIntro() {
-  const {
-    mobile
-  } = __ds_scope.useViewport();
-  return /*#__PURE__*/React.createElement(__ds_scope.Section, {
-    compact: true
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'flex',
-      flexDirection: mobile ? 'column' : 'row',
-      gap: mobile ? 36 : 'var(--space-9)',
-      alignItems: 'flex-start'
-    }
-  }, /*#__PURE__*/React.createElement("p", {
-    style: {
-      font: mobile ? 'var(--text-h3)' : 'var(--text-h2)',
-      fontWeight: 'var(--fw-medium)',
-      lineHeight: 1.5,
-      flex: '1.15 1 0'
-    }
-  }, "\u6211\u4EEC\u540C\u65F6\u62E5\u6709\u5A92\u4F53\u8D44\u6E90\u4E0E\u8D5B\u4E8B\u8D44\u6E90\u3002\u66DD\u5149\u4E0D\u662F\u4E70\u6D41\u91CF\uFF0C\u800C\u662F\u8BA9\u54C1\u724C\u8FDB\u5165\u771F\u5B9E\u7684\u4F53\u80B2\u573A\u666F\u3002"), /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 'var(--space-4)'
-    }
-  }, KEYS.map(([k, d]) => /*#__PURE__*/React.createElement("div", {
-    key: k,
-    style: {
-      display: 'flex',
-      gap: 'var(--space-4)',
-      paddingBottom: 'var(--space-4)',
-      borderBottom: '1px solid var(--border-hairline)'
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      font: 'var(--text-h4)',
-      width: 56,
-      flex: 'none'
-    }
-  }, k), /*#__PURE__*/React.createElement("span", {
-    style: {
-      font: 'var(--text-body-sm)',
-      color: 'var(--text-secondary)'
-    }
-  }, d))))));
+  const { mobile } = __ds_scope.useViewport();
+  return /*#__PURE__*/React.createElement(__ds_scope.Section, { compact: true },
+    /*#__PURE__*/React.createElement("div", { style: { display: 'flex', flexDirection: mobile ? 'column' : 'row', gap: mobile ? 40 : 'var(--space-9)', alignItems: 'flex-start' } },
+      /*#__PURE__*/React.createElement("p", { style: { font: mobile ? 'var(--text-h3)' : 'var(--text-h2)', fontWeight: 'var(--fw-medium)', lineHeight: 1.5, flex: '1.15 1 0' } }, "\u6211\u4EEC\u540C\u65F6\u62E5\u6709\u5A92\u4F53\u8D44\u6E90\u4E0E\u8D5B\u4E8B\u8D44\u6E90\u3002\u66DD\u5149\u4E0D\u662F\u4E70\u6D41\u91CF\uFF0C\u800C\u662F\u8BA9\u54C1\u724C\u8FDB\u5165\u771F\u5B9E\u7684\u4F53\u80B2\u573A\u666F\u3002"),
+      /*#__PURE__*/React.createElement("div", { style: { display: 'flex', flexDirection: 'column', flex: '1 1 0', width: '100%', maxWidth: mobile ? 'none' : 420 } },
+        KEYS.map(([n, k, d], i) => /*#__PURE__*/React.createElement("div", {
+          key: k, className: "bi-row",
+          style: { display: 'grid', gridTemplateColumns: 'auto 1fr', columnGap: 'var(--space-4)', rowGap: 4, padding: '20px 0', borderTop: '1px solid var(--border-hairline)', borderBottom: i === KEYS.length - 1 ? '1px solid var(--border-hairline)' : 'none' } },
+          /*#__PURE__*/React.createElement("span", { className: "bi-num", style: { font: 'var(--text-caption)', fontWeight: 'var(--fw-medium)', color: 'var(--accent)', letterSpacing: '.06em', paddingTop: 4 } }, n),
+          /*#__PURE__*/React.createElement("span", { style: { font: 'var(--text-h4)', fontWeight: 'var(--fw-bold)' } }, k),
+          /*#__PURE__*/React.createElement("span", null),
+          /*#__PURE__*/React.createElement("span", { style: { font: 'var(--text-body-sm)', color: 'var(--text-secondary)' } }, d)))))); 
 }
 Object.assign(__ds_scope, { BrandIntro });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/BrandIntro.jsx", error: String((e && e.message) || e) }); }

@@ -1,7 +1,7 @@
 (function(){var VAR=['rv-up','rv-wipe','rv-left','rv-scale','rv-right','rv-up'];
 var fine=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-function grid(el){return Array.prototype.filter.call(el.querySelectorAll('div'),function(d){var s=getComputedStyle(d);return s.display==='grid'&&d.children.length>1&&d.children.length<13})}
+function grid(el){return Array.prototype.filter.call(el.querySelectorAll('div'),function(d){if(d.classList.contains('bi-row'))return false;var s=getComputedStyle(d);return s.display==='grid'&&d.children.length>1&&d.children.length<13})}
 function tilt(el){if(!fine||el.dataset.tilt||!document.body.hasAttribute('data-tilt-cards'))return;el.dataset.tilt='1';
   var AMP=7,cur={rx:0,ry:0,s:1,z:0},tgt={rx:0,ry:0,s:1,z:0},raf=null,idle=0;
   el.style.transformStyle='preserve-3d';el.style.willChange='transform';

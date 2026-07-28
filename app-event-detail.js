@@ -4,7 +4,7 @@ var DS=window.TSPORTMEDIADesignSystem_968545;
 var SiteFooter=DS.SiteFooter,EVENTS=DS.EVENTS,Section=DS.Section,SectionHead=DS.SectionHead,Badge=DS.Badge,Icon=DS.Icon;
 var slug=new URLSearchParams(location.search).get('e');
 var evt=EVENTS.filter(function(x){return x.slug===slug})[0]||EVENTS[0];
-document.title=evt.title+'｜TPower Media';
+document.title=evt.title+'｜TPower Media';if(window.TPMLang)window.TPMLang.retitle&&window.TPMLang.retitle();
 var mob=function(){return window.matchMedia('(max-width: 760px)').matches};
 function DetailCards(){var mobile=mob();
   return h(Section,{compact:true},
